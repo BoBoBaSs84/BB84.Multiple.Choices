@@ -1,11 +1,6 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-	<PropertyGroup>
-		<IsTestProject>True</IsTestProject>
-		<TestingPlatformShowTestsFailure>True</TestingPlatformShowTestsFailure>
-	</PropertyGroup>
+﻿<Project Sdk="MSTest.Sdk">
 	<ItemGroup>
 		<PackageReference Include="Moq" />
-		<PackageReference Include="MSTest" />
 	</ItemGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\..\src\BB84.Multiple.Choices.Core\BB84.Multiple.Choices.Core.csproj" />
