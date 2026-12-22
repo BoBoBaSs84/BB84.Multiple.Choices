@@ -12,7 +12,7 @@ permissions:
 env:
   DOTNET_NOLOGO: true
   DOTNET_CLI_TELEMETRY_OPTOUT: true
-  SOLUTION: BB84.Extensions.slnx
+  SOLUTION: BB84.Multiple.Choices.slnx
   CONFIGURATION: Release
 
 jobs:
