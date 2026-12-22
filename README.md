@@ -1,6 +1,6 @@
 # BB84.Multiple.Choices
 
-A multiple-choice quiz application built with .NET 8, available as both a **console application** and a **Blazor WebAssembly** web app.
+A multiple-choice quiz application built with .NET 10.0, available as both a **console application** and a **Blazor WebAssembly** web app.
 
 [![CI](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/actions/workflows/ci.yml)
 [![CD](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/actions/workflows/cd.yml/badge.svg?event=push)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/actions/workflows/cd.yml)
