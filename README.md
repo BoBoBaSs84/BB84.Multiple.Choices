@@ -8,8 +8,8 @@ A multiple-choice quiz application built with .NET 8, available as both a **cons
 [![Dependabot](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/actions/workflows/dependabot/dependabot-updates/badge.svg?branch=main)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/actions/workflows/dependabot/dependabot-updates)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![C#](https://img.shields.io/badge/C%23-13.0-239120)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices)
-[![.NET8.0](https://img.shields.io/badge/.NET-8.0-5C2D91)](https://docs.microsoft.com/en-us/dotnet/standard/net-standard)
+[![C#](https://img.shields.io/badge/C%23-14.0-239120)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices)
+[![.NET10.0](https://img.shields.io/badge/.NET-10.0-5C2D91)](https://learn.microsoft.com/de-de/dotnet/core/whats-new/dotnet-10/overview)
 [![Issues](https://img.shields.io/github/issues/BoBoBaSs84/BB84.Multiple.Choices)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/issues)
 [![LastCommit](https://img.shields.io/github/last-commit/BoBoBaSs84/BB84.Multiple.Choices)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/commit/main)
 [![PullRequests](https://img.shields.io/github/issues-pr/BoBoBaSs84/BB84.Multiple.Choices)](https://github.com/BoBoBaSs84/BB84.Multiple.Choices/pulls)
@@ -50,7 +50,7 @@ BB84.Multiple.Choices.Web (Blazor WASM)
 
 ### Prerequisites
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ### Run the Console App
 
